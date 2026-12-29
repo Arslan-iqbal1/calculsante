@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculateur de métabolisme de base (MB) | CalculSante</title>
+<meta name="description" content="Calculez votre métabolisme de base : les calories brûlées au repos chaque jour.">
+<link rel="stylesheet" href="/style.css"></head><body>
+<header><a href="/">CalculSante</a><nav><a href="/">Accueil</a><a href="/blog/">Blog santé</a><a href="/a-propos/">À propos</a><a href="/contact/">Contact</a></nav></header>
+<main><h1>Calculateur de métabolisme de base (MB)</h1><p>Calculez votre métabolisme de base : les calories brûlées au repos chaque jour.</p><div class=card><label>Sexe</label><select id=s><option value=h>Homme</option><option value=f>Femme</option></select>
+<label>Âge</label><input id=a type=number value=30><label>Poids (kg)</label><input id=p type=number value=70>
+<label>Taille (cm)</label><input id=t type=number value=170>
+<button onclick="calc()">Calculer mon métabolisme</button><div class=result id=r></div>
+<script>function calc(){let s=document.getElementById('s').value,a=+document.getElementById('a').value,p=+document.getElementById('p').value,t=+document.getElementById('t').value;let bmr=s=='h'?10*p+6.25*t-5*a+5:10*p+6.25*t-5*a-161;let r=document.getElementById('r');r.style.display='block';r.innerHTML='<b>Votre métabolisme de base : environ '+Math.round(bmr)+' kcal/jour</b><br><span class=note>C\'est l\'énergie dépensée au repos complet. Votre dépense totale est plus élevée avec l\'activité quotidienne.</span>'}</script></div><p class=note>Vos données sont calculées dans votre navigateur et ne sont ni enregistrées ni envoyées.</p><p class=meta>Source de la formule : Formule de Mifflin-St Jeor (1990), largement utilisée pour estimer le métabolisme de base des adultes.</p><div class=faq><h2>Questions fréquentes</h2><details><summary>Le métabolisme ralentit-il avec l'âge ?</summary><p>Oui, progressivement, en partie à cause de la baisse de la masse musculaire. L'activité physique régulière aide à la préserver.</p></details></div><p><a href='/'>← Tous les calculateurs</a> · <a href='/blog/'>Blog santé</a></p></main>
+<footer>CalculSante fournit des estimations générales à titre d'information uniquement. Ces outils ne remplacent pas l'avis d'un médecin. <a href="/confidentialite/">Confidentialité</a> · <a href="/mentions-legales/">Mentions légales</a></footer>
+</body></html>
