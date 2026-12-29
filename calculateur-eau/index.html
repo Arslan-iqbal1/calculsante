@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculateur d&#x27;eau par jour | CalculSante</title>
+<meta name="description" content="Combien d&#x27;eau boire par jour ? Estimez votre besoin en eau selon votre poids et votre activité.">
+<link rel="stylesheet" href="/style.css"></head><body>
+<header><a href="/">CalculSante</a><nav><a href="/">Accueil</a><a href="/blog/">Blog santé</a><a href="/a-propos/">À propos</a><a href="/contact/">Contact</a></nav></header>
+<main><h1>Calculateur d'eau par jour</h1><p>Combien d'eau boire par jour ? Estimez votre besoin en eau selon votre poids et votre activité.</p><div class=card><label>Poids (kg)</label><input id=p type=number value=70>
+<label>Activité physique (minutes/jour)</label><input id=m type=number value=30>
+<button onclick="calc()">Calculer mon besoin en eau</button><div class=result id=r></div>
+<script>function calc(){let p=+document.getElementById('p').value,m=+document.getElementById('m').value;let litres=p*0.033+m*0.012;let r=document.getElementById('r');r.style.display='block';r.innerHTML='<b>Environ '+litres.toFixed(1).replace('.',',')+' litres par jour</b> (soit environ '+Math.round(litres*4)+' verres)<br><span class=note>Estimation générale. La soif, la chaleur et l\'alimentation influencent aussi vos besoins.</span>'}</script></div><p class=note>Vos données sont calculées dans votre navigateur et ne sont ni enregistrées ni envoyées.</p><p class=meta>Source de la formule : Estimation générale d'environ 30 à 35 ml par kilo de poids corporel, ajustée selon l'activité.</p><div class=faq><h2>Questions fréquentes</h2><details><summary>Faut-il vraiment boire 2 litres par jour ?</summary><p>Pas forcément : le besoin dépend du poids, de la chaleur, de l'activité et de l'alimentation. La soif reste un repère fiable pour la plupart des adultes en bonne santé.</p></details></div><p><a href='/'>← Tous les calculateurs</a> · <a href='/blog/'>Blog santé</a></p></main>
+<footer>CalculSante fournit des estimations générales à titre d'information uniquement. Ces outils ne remplacent pas l'avis d'un médecin. <a href="/confidentialite/">Confidentialité</a> · <a href="/mentions-legales/">Mentions légales</a></footer>
+</body></html>
