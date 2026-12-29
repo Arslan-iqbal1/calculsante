@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculateur de poids idéal | CalculSante</title>
+<meta name="description" content="Estimez votre fourchette de poids santé selon votre taille, d&#x27;après les repères de l&#x27;OMS.">
+<link rel="stylesheet" href="/style.css"></head><body>
+<header><a href="/">CalculSante</a><nav><a href="/">Accueil</a><a href="/blog/">Blog santé</a><a href="/a-propos/">À propos</a><a href="/contact/">Contact</a></nav></header>
+<main><h1>Calculateur de poids idéal</h1><p>Estimez votre fourchette de poids santé selon votre taille, d'après les repères de l'OMS.</p><div class=card><label>Taille (cm)</label><input id=t type=number value=170>
+<button onclick="calc()">Calculer mon poids idéal</button><div class=result id=r></div>
+<script>function calc(){let t=+document.getElementById('t').value/100;let min=18.5*t*t,max=24.9*t*t;let r=document.getElementById('r');r.style.display='block';r.innerHTML='<b>Fourchette de poids santé : '+min.toFixed(1).replace('.',',')+' à '+max.toFixed(1).replace('.',',')+' kg</b><br><span class=note>Basée sur un IMC de 18,5 à 24,9 (OMS). Le poids « idéal » dépend aussi de la musculature et de la morphologie.</span>'}</script></div><p class=note>Vos données sont calculées dans votre navigateur et ne sont ni enregistrées ni envoyées.</p><p class=meta>Source de la formule : Fourchette déduite des repères de l'OMS : IMC de 18,5 à 24,9 pour votre taille.</p><div class=faq><h2>Questions fréquentes</h2><details><summary>Existe-t-il un poids idéal unique ?</summary><p>Non. Il s'agit d'une fourchette indicative ; la morphologie et la musculature font varier le poids de forme d'une personne à l'autre.</p></details></div><p><a href='/'>← Tous les calculateurs</a> · <a href='/blog/'>Blog santé</a></p></main>
+<footer>CalculSante fournit des estimations générales à titre d'information uniquement. Ces outils ne remplacent pas l'avis d'un médecin. <a href="/confidentialite/">Confidentialité</a> · <a href="/mentions-legales/">Mentions légales</a></footer>
+</body></html>
