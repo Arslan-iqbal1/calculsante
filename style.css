@@ -1,0 +1,21 @@
+:root{--bg:#f7faf9;--card:#fff;--ink:#12312b;--mut:#5b726c;--acc:#0e7c66;--acc2:#e6f4f0;--warn:#b45309}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:#0b3d33;color:#fff;padding:18px 20px}header a{color:#fff;text-decoration:none;font-weight:800;font-size:24px}
+nav a{color:#cdeee5;margin-right:16px;font-weight:600;font-size:15px}
+main{max-width:920px;margin:0 auto;padding:28px 18px 60px}
+.hero{background:linear-gradient(135deg,#0e7c66,#0b3d33);color:#fff;border-radius:18px;padding:34px 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:22px 0}
+.card{background:var(--card);border:1px solid #dcebe6;border-radius:14px;padding:20px}
+.card a{color:var(--acc);font-weight:700;text-decoration:none}
+label{display:block;font-weight:650;margin:14px 0 6px}
+input,select{width:100%;padding:12px;border:1px solid #b9d2ca;border-radius:10px;font-size:16px}
+button{background:var(--acc);color:#fff;border:0;padding:13px 22px;border-radius:10px;font-size:16px;font-weight:750;cursor:pointer;margin-top:18px;width:100%}
+.result{background:var(--acc2);border-radius:12px;padding:18px;margin-top:18px;font-size:18px;display:none}
+.note{color:var(--mut);font-size:14px}.warn{color:var(--warn)}
+footer{max-width:920px;margin:0 auto;padding:20px 18px 40px;color:var(--mut);font-size:14px}
+table{width:100%;border-collapse:collapse;background:#fff}td,th{border:1px solid #dcebe6;padding:10px;text-align:left}
+.gauge{height:18px;border-radius:9px;background:linear-gradient(90deg,#3b82f6 0 18%,#22c55e 18% 45%,#f59e0b 45% 65%,#ef4444 65% 100%);position:relative;margin:16px 0 6px}
+.marker{position:absolute;top:-6px;width:4px;height:30px;background:#12312b;border-radius:2px}
+.faq details{background:#fff;border:1px solid #dcebe6;border-radius:12px;padding:14px 18px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}
+.meta{color:var(--mut);font-size:14px}
